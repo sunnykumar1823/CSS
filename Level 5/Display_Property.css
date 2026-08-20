@@ -1,0 +1,31 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.box {
+    height: 50px;
+    width: 50px;
+    /* display: block; */
+    /* display: inline; */
+    display: inline-block;
+}
+
+#box1 {
+    border: 2px solid red;
+    background-color: green;
+    display: none;
+
+}
+
+#box2 {
+    border: 2px solid greenyellow;
+    background-color: red;
+    margin-top: 5px;
+}
+
+#box3 {
+    border: 2px solid pink;
+    background-color: blue;
+    margin-top: 5px;
+}

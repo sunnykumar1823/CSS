@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transform Translate and Scew</title>
+    <style>
+        .box {
+            height: 50px;
+            width: 80px;
+            margin-bottom: 5px;
+            border: 2px soild black;
+            border-radius: 5px;
+            background-color: red;
+            position: relative;
+            top: 50px;
+            left: 50px;
+            transition: all 2s ease-in-out;
+        }
+
+        #box1:hover {
+
+            transform: translate(50px);
+
+        }
+
+        #box2:hover {
+
+            transform: translatex(50px);
+        }
+
+        #box3:hover {
+
+            transform: translatey(50px);
+        }
+
+        #box4:hover {
+
+
+            transform: translate(50px, 50px);
+        }
+
+        #box5:hover {
+
+
+            transform: translate(-50px);
+        }
+
+        /* skew proprety */
+        #box6 {
+            margin-top: 50px;
+            background-color: blue;
+        }
+
+        #box6:hover {
+            background-color: green;
+            transform: skew(90deg);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box" id="box1">Translate</div>
+    <div class="box" id="box2">Translate x</div>
+    <div class="box" id="box3">Translate y</div>
+    <div class="box" id="box4">Translate x and y</div>
+    <div class="box" id="box5">Translate</div>
+
+    <!-- skew property -->
+    <div class="box" id="box6">Skew</div>
+
+
+</body>
+
+</html>

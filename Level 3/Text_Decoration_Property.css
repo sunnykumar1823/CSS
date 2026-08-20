@@ -1,0 +1,16 @@
+#box1 {
+    text-decoration: underline;
+}
+
+#box2 {
+    text-decoration: overline;
+    text-decoration-color: red;
+}
+
+#box3 {
+    text-decoration: line-through;
+}
+
+a {
+    text-decoration: none;
+}

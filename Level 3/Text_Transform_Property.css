@@ -1,0 +1,11 @@
+#box1 {
+    text-transform: uppercase;
+}
+
+#box2 {
+    text-transform: lowercase;
+}
+
+#box3 {
+    text-transform: capitalize;
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Property</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .div {
+            margin: 5px;
+            height: 100px;
+            width: 100px;
+            border: 2px yellow dotted;
+            background-color: chocolate;
+        }
+
+        #div1 {
+            background-color: red;
+
+            position: static;
+        }
+
+        #div2 {
+            background-color: gray;
+            position: relative;
+            top: 20px;
+            left: 100px;
+
+        }
+
+        #div3 {
+            background-color: green;
+            position: absolute;
+            top: 40px;
+
+        }
+
+        #div4 {
+            background-color: blue;
+            position: fixed;
+            left: 150px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div id="div1" class="div">Static</div>
+    <div id="div2" class="div">Relative</div>
+    <div id="div3" class="div">Absolute</div>
+    <div id="div4" class="div">Fixed</div>
+    <div class="div">div</div>
+    <div class="div">div</div>
+    <div class="div">div</div>
+    <div class="div">div</div>
+    <div class="div">div</div>
+    <div class="div">div</div>
+    <div class="div">div</div>
+    <div class="div">div</div>
+</body>
+
+</html>
